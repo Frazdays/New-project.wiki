@@ -1,4 +1,4 @@
-# ** Bienvenue à notre nouveau wiki " New-project " **
+# **Bienvenue à notre nouveau wiki " New-project "**
 
 les informations contenues dans ce wiki serviront notamment aux débutants ou nouveaux arrivants pour:
 
